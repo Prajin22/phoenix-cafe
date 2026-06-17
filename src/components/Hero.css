@@ -6,6 +6,13 @@
   background-attachment: fixed;
 }
 
+@media (max-width: 768px) {
+  .hero {
+    background-attachment: scroll;
+    min-height: 60vh;
+  }
+}
+
 .hero-content {
   max-width: 800px;
   animation: fadeIn 1s ease-out;
