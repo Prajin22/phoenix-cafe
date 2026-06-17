@@ -1,0 +1,72 @@
+.order-section {
+  background-color: var(--color-bg);
+}
+
+.order-cards {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.order-card {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+
+.order-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: var(--color-primary);
+  transition: var(--transition);
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.order-card:hover::before {
+  width: 8px;
+}
+
+.swiggy-card::before { background-color: #fc8019; }
+.zomato-card::before { background-color: #e23744; }
+
+.card-content h3 {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--color-text);
+}
+
+.card-content p {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+}
+
+.card-icon {
+  font-size: 3rem;
+  opacity: 0.8;
+  transition: var(--transition);
+}
+
+.order-card:hover .card-icon {
+  transform: scale(1.1) rotate(5deg);
+}
